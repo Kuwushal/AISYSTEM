@@ -1,0 +1,15 @@
+Natural Language Processing (NLP) is a field of Artificial Intelligence that focuses on the interaction between computers and human language.
+NLP enables machines to read, understand, and generate human language in a meaningful way.
+Tokenization is the process of breaking text into individual words or subwords called tokens.
+Part-of-speech tagging assigns grammatical labels like noun, verb, and adjective to each token in a sentence.
+Named Entity Recognition (NER) identifies and classifies entities like names, dates, and locations in text.
+Sentiment analysis is the task of determining the emotional tone or opinion expressed in a piece of text.
+Machine translation uses NLP models to automatically translate text from one language to another.
+Text summarization condenses long documents into shorter versions while preserving the key information.
+Question answering systems use NLP to find and return relevant answers from a given text or knowledge base.
+Word embeddings like Word2Vec and GloVe represent words as dense vectors in a continuous vector space.
+BERT (Bidirectional Encoder Representations from Transformers) is a powerful pre-trained NLP model developed by Google.
+GPT (Generative Pre-trained Transformer) models are designed to generate coherent and contextually relevant text.
+RAG (Retrieval-Augmented Generation) combines information retrieval with language generation for more accurate answers.
+Text classification assigns predefined categories to text documents based on their content.
+NLP is used in chatbots, virtual assistants, search engines, and automated customer support systems.

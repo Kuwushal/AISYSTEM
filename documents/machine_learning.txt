@@ -1,0 +1,15 @@
+Machine Learning is a branch of Artificial Intelligence that focuses on building systems that learn from data.
+Instead of being explicitly programmed, these systems improve their performance over time through experience.
+There are three main types of machine learning: supervised learning, unsupervised learning, and reinforcement learning.
+In supervised learning, the model is trained on labeled data, meaning each input has a corresponding output.
+Common supervised learning algorithms include linear regression, logistic regression, decision trees, and support vector machines.
+Unsupervised learning deals with unlabeled data and tries to find hidden patterns or groupings in the data.
+Clustering and dimensionality reduction are common unsupervised learning techniques.
+Reinforcement learning is inspired by behavioral psychology where an agent learns by interacting with an environment and receiving rewards or penalties.
+Machine learning is widely used in spam detection, recommendation systems, fraud detection, and medical diagnosis.
+The quality and quantity of training data is one of the most important factors in building accurate machine learning models.
+Overfitting occurs when a model learns the training data too well and performs poorly on new unseen data.
+Regularization techniques like L1 and L2 are used to prevent overfitting in machine learning models.
+Cross validation is a technique used to evaluate the performance of a machine learning model on unseen data.
+Feature engineering is the process of selecting and transforming raw data into meaningful inputs for machine learning models.
+Popular machine learning libraries include Scikit-learn, TensorFlow, PyTorch, and XGBoost.

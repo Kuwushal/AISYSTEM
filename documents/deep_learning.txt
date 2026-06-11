@@ -1,0 +1,15 @@
+Deep Learning is a subset of machine learning that uses neural networks with many layers to learn from large amounts of data.
+The term deep refers to the number of layers in the neural network, which can range from a few to hundreds of layers.
+Each layer in a neural network learns increasingly abstract representations of the input data.
+The basic building block of a neural network is the neuron, which takes inputs, applies a weight, and passes the result through an activation function.
+Common activation functions include ReLU, Sigmoid, and Tanh, each serving different purposes in the network.
+Convolutional Neural Networks (CNNs) are specialized deep learning models designed for processing grid-like data such as images.
+CNNs use convolutional layers to automatically detect features like edges, shapes, and textures in images.
+Recurrent Neural Networks (RNNs) are designed to work with sequential data like text and time series.
+Long Short-Term Memory (LSTM) networks are a type of RNN that can learn long-term dependencies in sequential data.
+Transformers are a modern deep learning architecture that has revolutionized Natural Language Processing tasks.
+The attention mechanism in transformers allows the model to focus on relevant parts of the input when making predictions.
+Deep learning models require large amounts of labeled data and significant computational resources to train effectively.
+GPUs are commonly used to train deep learning models because they can perform many parallel computations simultaneously.
+Transfer learning allows developers to use pre-trained deep learning models and fine-tune them for specific tasks.
+Popular deep learning frameworks include TensorFlow, PyTorch, Keras, and JAX.

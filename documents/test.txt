@@ -1,0 +1,5 @@
+Artificial Intelligence is transforming the world in many ways.
+Machine learning is a subset of AI that allows systems to learn from data.
+Deep learning uses neural networks with many layers to process complex data.
+Natural Language Processing (NLP) enables computers to understand human language.
+Computer vision allows machines to interpret and understand visual information from the world.

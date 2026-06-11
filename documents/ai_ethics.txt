@@ -1,0 +1,15 @@
+AI Ethics is the field concerned with the moral implications and societal impact of Artificial Intelligence systems.
+As AI becomes more powerful and widespread, it is important to ensure these systems are fair, transparent, and accountable.
+Bias in AI occurs when a model produces systematically unfair outcomes for certain groups of people.
+Bias often originates from training data that does not represent all groups equally or fairly.
+Fairness in AI means that a system should treat all individuals and groups equitably regardless of race, gender, or age.
+Explainability refers to the ability to understand and interpret why an AI model made a specific decision.
+Black box models like deep neural networks are often difficult to explain, which raises concerns in high-stakes domains.
+Privacy is a major concern in AI because many models require large amounts of personal data to train effectively.
+Differential privacy is a technique that adds noise to data to protect individual privacy while still allowing useful analysis.
+Accountability in AI means that developers and organizations should be responsible for the outcomes of their AI systems.
+The General Data Protection Regulation (GDPR) in Europe sets strict rules on how personal data can be collected and used by AI systems.
+Autonomous weapons raise serious ethical questions about the use of AI in military and life-or-death decisions.
+Job displacement is a concern as AI automation may replace certain human jobs in industries like manufacturing and customer service.
+AI governance frameworks are being developed by governments and organizations to regulate the responsible use of AI.
+Ensuring diversity in AI research teams is essential to reduce bias and build systems that work well for everyone.

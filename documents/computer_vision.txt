@@ -1,0 +1,15 @@
+Computer Vision is a field of Artificial Intelligence that enables machines to interpret and understand visual information from the world.
+It involves teaching computers to process and analyze images and videos the same way humans do.
+Image classification is the task of assigning a label to an entire image based on its content.
+Object detection identifies and locates multiple objects within an image by drawing bounding boxes around them.
+Image segmentation divides an image into meaningful regions by assigning a label to every pixel.
+Facial recognition uses computer vision to identify or verify a person based on their facial features.
+Optical Character Recognition (OCR) extracts text from images and converts it into machine-readable format.
+Convolutional Neural Networks are the backbone of most modern computer vision systems.
+Data augmentation techniques like rotation, flipping, and cropping are used to increase the diversity of training data.
+Transfer learning with pre-trained models like VGG, ResNet, and EfficientNet is widely used in computer vision tasks.
+Self-driving cars rely heavily on computer vision to detect roads, pedestrians, traffic signs, and other vehicles.
+Medical imaging uses computer vision to detect diseases like cancer from X-rays, MRIs, and CT scans.
+Pose estimation is the task of detecting the position and orientation of a person's body parts in an image or video.
+Video analysis extends image-based computer vision to understand motion and temporal patterns across frames.
+OpenCV is a popular open-source library used for real-time computer vision applications.
